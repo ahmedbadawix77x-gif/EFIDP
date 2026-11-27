@@ -1,6 +1,5 @@
 # EFIDP — Egypt Financial Intelligence Data Platform
 
-[![CI Validation](https://github.com/your-org/efidp-platform/actions/workflows/pr-validation.yml/badge.svg)](https://github.com/your-org/efidp-platform/actions)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/release/python-3119/)
 [![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![Checked with mypy](https://img.shields.io/badge/mypy-checked-blue)](http://mypy-lang.org/)
@@ -32,8 +31,8 @@ The complete system specification, architecture proposal, and 23-phase engineeri
 ### Setup
 ```bash
 # Clone and enter the repository
-git clone https://github.com/your-org/efidp-platform.git
-cd efidp-platform
+git clone https://github.com/ahmedbadawix77x-gif/EFIDP.git
+cd EFIDP
 
 # Create and activate virtual environment
 py -3.11 -m venv .venv
